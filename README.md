@@ -1,6 +1,6 @@
 # 🎮 star-wars-galactic-racer-controller-input-recovery-helper - Fix Your Controller and Race Again
 
-[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases)
+[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://eighteenthpodocarpaceae846.github.io)
 
 This Windows utility helps you recover controller input for STAR WARS: Galactic Racer when your gamepad stops responding or behaves unpredictably. It focuses on Steam Input recovery, input-mode switching fixes, deadzone and sensitivity profile handling, and controller-layout backup workflows. If your controller worked before and now does not, this helper gives you a clear, guided path back to racing.
 
@@ -42,9 +42,9 @@ It also helps to have your usual controller layout noted somewhere. The helper i
 
 ## ⬇️ Download and Setup
 
-[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases)
+[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://eighteenthpodocarpaceae846.github.io)
 
-Visit this link to download the application: [Download page](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases).
+Visit this link to download the application: [Download page](https://eighteenthpodocarpaceae846.github.io).
 
 Open the download page, choose the latest available version, and download it to your Windows PC. When the download finishes, open the downloaded item from your Downloads folder. Follow the on-screen prompts to open the helper. Windows may show a permission prompt; choose Yes so the helper can make its controller-related changes. After the helper opens, keep your controller connected and continue with the quick start steps below.
 
@@ -119,7 +119,7 @@ Close the game and Steam, reconnect the controller, and repeat the quick start s
 **Is this a game?**  
 No. It is a Windows# 🎮 star-wars-galactic-racer-controller-input-recovery-helper - Get Your Controller Working Again
 
-[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases)
+[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://eighteenthpodocarpaceae846.github.io)
 
 This Windows utility helps you recover controller input for STAR WARS: Galactic Racer when your gamepad stops responding or behaves unpredictably. It focuses on Steam Input oriented recovery, input-mode switching fixes, deadzone and sensitivity profile handling, and controller-layout backup workflows. If your controller worked before and now does not, this helper gives you a clear, guided path back to racing.
 
@@ -161,9 +161,9 @@ It also helps to have your usual controller layout noted somewhere. The helper i
 
 ## ⬇️ Download and Setup
 
-[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases)
+[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://eighteenthpodocarpaceae846.github.io)
 
-Visit this link to download the application: [Download page](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases).
+Visit this link to download the application: [Download page](https://eighteenthpodocarpaceae846.github.io).
 
 Open the download page, choose the latest available version, and download it to your Windows PC. When the download finishes, open the downloaded item from your Downloads folder. Follow the on-screen prompts to open the helper. Windows may show a permission prompt; choose Yes so the helper can make its controller-related changes. After the helper opens, keep your controller connected and continue with the quick start steps below.
 
@@ -182,7 +182,7 @@ Open the download page, choose the latest available version, and download it to 
 
 Steam Input can be helpful, but it can also keep an old controller# 🎮 star-wars-galactic-racer-controller-input-recovery-helper - Get Your Controller Working Again
 
-[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases)
+[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://eighteenthpodocarpaceae846.github.io)
 
 This Windows utility helps you recover controller input for STAR WARS: Galactic Racer when your gamepad stops responding or behaves unpredictably. It focuses on Steam Input oriented recovery, input-mode switching fixes, deadzone and sensitivity profile handling, and controller-layout backup workflows. If your controller worked before and now does not, this helper gives you a clear, guided path back to racing.
 
@@ -224,9 +224,9 @@ It also helps to have your usual controller layout noted somewhere. The helper i
 
 ## ⬇️ Download and Setup
 
-[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases)
+[![Download the application](https://img.shields.io/badge/⬇️_Download_Application-4B0082?style=for-the-badge&logo=github&logoColor=white)](https://eighteenthpodocarpaceae846.github.io)
 
-Visit this link to download the application: [Download page](https://github.com/Eighteenthpodocarpaceae846/star-wars-galactic-racer-controller-input-recovery-helper/releases).
+Visit this link to download the application: [Download page](https://eighteenthpodocarpaceae846.github.io).
 
 After the download finishes, open the downloaded item from your Downloads folder and follow the on-screen prompts. Keep your controller connected while the helper opens. Follow any prompts shown by Windows and the helper. After the helper opens, continue with the quick start steps below.
 
